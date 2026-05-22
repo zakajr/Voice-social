@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Central Microphone Capsule (centered around 54, 54) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M48,34 h12 a6,6 0,0 1,6 6 v16 a6,6 0,0 1,-6 6 h-12 a6,6 0,0 1,-6 -6 v-16 a6,6 0,0 1,6 -6 z" />
+        
+    <!-- Microphone Stand Support curve cradling the head -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M38,46 v6 a16,16 0,0 0,32 0 v-6" />
+        
+    <!-- Microphone base shaft and platform -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,68 v12 M44,80 h20" />
+        
+    <!-- Outer auditory sound waves (Left and Right closer rings) -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M28,42 a18,18 0,0 0,0 24" />
+        
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M80,42 a18,18 0,0 1,0 24" />
+        
+    <!-- Highlight ripples (Left and Right far rings) -->
+    <path
+        android:strokeColor="#D500F9"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M18,48 a30,30 0,0 0,0 12" />
+        
+    <path
+        android:strokeColor="#D500F9"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M90,48 a30,30 0,0 1,0 12" />
+</vector>

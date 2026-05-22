@@ -1,0 +1,6 @@
+{
+  "name": "Voice Social",
+  "description": "A voice-first social network featuring audio posts with real-time transcriptions and interactive live audio rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
